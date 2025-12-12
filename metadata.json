@@ -1,0 +1,5 @@
+{
+  "name": "Placar Tribal",
+  "description": "Um aplicativo de pontuação com temática tribal para gerenciar pontos de equipes (Vermelha, Azul, Amarela).",
+  "requestFramePermissions": []
+}
